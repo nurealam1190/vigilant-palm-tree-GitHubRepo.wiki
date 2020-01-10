@@ -1,2 +1,2 @@
 * [Home](HomePage)
-* [Getting Started](Getting Started)
+* [Getting Started](Getting-Started)
